@@ -1,0 +1,8 @@
+# secrets
+.env
+.env.local
+.env.*
+*.pem
+*.key
+
+node_modules/
